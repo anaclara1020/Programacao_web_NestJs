@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.venv/
+.npm-cache/
+.pip-cache/
+servidor-testes.log
+*.tsbuildinfo
+__pycache__/
+*.pyc
